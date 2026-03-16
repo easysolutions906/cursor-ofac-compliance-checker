@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ofac": {
+      "command": "npx",
+      "args": ["-y", "@easysolutions906/mcp-ofac"]
+    }
+  }
+}

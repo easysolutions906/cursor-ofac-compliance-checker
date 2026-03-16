@@ -1,0 +1,1 @@
+Screen the provided customer name against the OFAC SDN sanctions list using the ofac_screen tool. Report the results including match score, entity details, and sanctions program. If matches are found, flag them clearly with the match type (exact/strong/partial). Always include the list version and screening timestamp for audit purposes.

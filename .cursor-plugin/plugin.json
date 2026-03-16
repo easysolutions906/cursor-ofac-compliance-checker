@@ -1,0 +1,6 @@
+{
+  "name": "ofac-compliance-checker",
+  "description": "OFAC sanctions screening for fintech developers. Screen customer names against the SDN list with fuzzy matching directly from your IDE.",
+  "version": "1.0.0",
+  "author": { "name": "easysolutions906" }
+}

@@ -1,0 +1,1 @@
+Screen a list of customer names against the OFAC SDN list using ofac_screen_batch. Present results in a table format showing each name, match count, highest score, and top match entity. Flag any names with strong or exact matches.

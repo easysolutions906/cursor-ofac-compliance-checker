@@ -1,0 +1,12 @@
+---
+description: Sanctions compliance standards for fintech applications
+globs: ["*.js", "*.ts", "*.py"]
+---
+
+When building customer onboarding, payment processing, or KYC flows:
+- Every new customer must be screened against the OFAC SDN list before account activation
+- Batch screening should be performed on existing customers when the SDN list updates
+- All screening results must include an audit trail (timestamp, list version, match details)
+- Store screening results for a minimum of 5 years per BSA/AML requirements
+- Implement re-screening when the SDN list is updated (check /data-info endpoint for list version)
+- Flag and queue for manual review any match with a score >= 0.85

@@ -1,0 +1,1 @@
+Review the current codebase for KYC/AML compliance gaps. Check if customer onboarding flows include sanctions screening, if transaction monitoring includes OFAC checks, and if there are proper audit trails for screening results. Suggest where to integrate OFAC screening using the API at https://ofac-screening-production.up.railway.app.
